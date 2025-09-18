@@ -8,7 +8,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from pydantic.v1 import BaseModel, Field
 from .models import DocumentData
 
-load_dotenv()
+load_dotenv(dotenv_path=os.path.join(os.path.dirname(__file__), ".env"), encoding="utf-8")
 
 # Initialize EasyOCR reader
 reader = easyocr.Reader(['en'])
